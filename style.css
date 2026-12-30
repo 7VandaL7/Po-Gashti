@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+.container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 30px;
+}
+.logo{
+    width: 400px;
+}
+.logo h1{
+    color: #1877f2;
+    font-size: 48px;
+    font-weight: bold;
+}
+.logo p{
+    font-size: 24px;
+    margin-top: 15px;
+}
+.karte{
+    background: white;
+    width: 380px;
+    padding:20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px #0002;
+    text-align: center;
+}
+.karte input{
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+}
+button{
+    border:none;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: bold;
+}
+.login{
+    width: 100%;
+    padding: 14px;
+    background: #1877f2;
+    color:white;
+    font-size: 18px;
+}
+.forgot{
+    color:#1877f2;
+    margin: 18px;
+    font-size: 13px;
+}
+hr{
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 20px 0
+}
+.create{
+    background: #42b72a;
+    color: white;
+    padding: 15px 20px;
+    font-size: 15px;
+}
+button:hover{
+    opacity: 0.85;
+}
